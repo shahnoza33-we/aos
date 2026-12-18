@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bilim Maskani — o'quv markazi</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="bg-[#f6f7fb] text-[#1b2036] font-[Nunito]">
+  <div class="navbar bg-white shadow-sm sticky top-0 z-30">
+    <div class="navbar-start">
+      <div class="dropdown">
+        <label tabindex="0" class="btn btn-ghost lg:hidden" aria-label="Menyu">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h10"/></svg>
+        </label>
+        <ul tabindex="0" class="menu dropdown-content mt-3 z-10 p-2 shadow bg-white rounded-box w-52">
+          <li><a href="#kurslar">Kurslar</a></li>
+          <li><a href="#ustozlar">Ustozlar</a></li>
+          <li><a href="#narx">Narxlar</a></li>
+          <li><a href="#yozilish">Yozilish</a></li>
+        </ul>
+      </div>
+      <a href="#" class="btn btn-ghost text-xl font-extrabold text-[#1e2a5a]">Bilim Maskani</a>
+    </div>
+
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal gap-1 font-semibold">
+        <li><a href="#kurslar">Kurslar</a></li>
+        <li><a href="#ustozlar">Ustozlar</a></li>
+        <li><a href="#narx">Narxlar</a></li>
+        <li><a href="#yozilish">Yozilish</a></li>
+      </ul>
+    </div>
+
+    <div class="navbar-end">
+      <a href="#yozilish" class="btn btn-sm sm:btn-md bg-[#ff7a1a] hover:bg-[#ff7a1a]/90 border-0 text-white">Kursga yozilish</a>
+    </div>
+  </div>
+
+  <section class="bg-[#1e2a5a] text-white">
+    <div class="max-w-5xl mx-auto px-4 py-16 md:py-24 text-center md:text-left">
+      <h1 data-aos="fade-up" class="text-4xl sm:text-5xl font-extrabold leading-tight max-w-2xl">
+        Bilimni o'rganish — kichik guruhda, tajribali ustoz bilan.
+      </h1>
+      <p data-aos="fade-up" data-aos-delay="150" class="mt-5 text-lg text-white/80 max-w-xl">
+        Toshkentdagi o'quv markazimizda ingliz tili, matematika va dasturlashni 8 yoshdan kattalargacha o'rgatamiz. Har guruhda 10 nafardan ko'p o'quvchi bo'lmaydi.
+      </p>
+      <div data-aos="fade-up" data-aos-delay="300" class="mt-8 flex flex-wrap gap-3 justify-center md:justify-start">
+        <a href="#kurslar" class="btn bg-[#ff7a1a] hover:bg-[#ff7a1a]/90 border-0 text-white">Kurslarni ko'rish</a>
+        <a href="#yozilish" class="btn btn-outline text-white hover:bg-white hover:text-[#1e2a5a]">Bepul sinov darsi</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-5xl mx-auto px-4 -mt-8">
+    <div data-aos="fade-up" class="stats stats-vertical sm:stats-horizontal shadow w-full bg-white">
+      <div class="stat">
+        <div class="stat-title">O'quvchilar</div>
+        <div class="stat-value text-[#1e2a5a]">850+</div>
+        <div class="stat-desc">8 yildan beri</div>
+      </div>
+      <div class="stat">
+        <div class="stat-title">Ustozlar</div>
+        <div class="stat-value text-[#1e2a5a]">18</div>
+        <div class="stat-desc">sertifikatli mutaxassis</div>
+      </div>
+      <div class="stat">
+        <div class="stat-title">Guruhda</div>
+        <div class="stat-value text-[#1e2a5a]">10 tagacha</div>
+        <div class="stat-desc">har kimga e'tibor</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kurslar" class="max-w-5xl mx-auto px-4 py-16 scroll-mt-16">
+    <h2 data-aos="fade-up" class="text-3xl font-extrabold text-[#1e2a5a]">Kurslar</h2>
+    <p class="mt-2 text-gray-600">O'zingizga mos yo'nalishni tanlang.</p>
+
+    <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+      <div data-aos="fade-up" data-aos-delay="0" class="card bg-white shadow-sm">
+        <div class="card-body">
+          <div class="text-4xl">🇬🇧</div>
+          <h3 class="card-title">Ingliz tili</h3>
+          <p>A1 dan IELTS gacha. Gaplashish amaliyoti har darsda.</p>
+          <span class="badge badge-outline">3 oy · haftada 3 dars</span>
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-delay="100" class="card bg-white shadow-sm">
+        <div class="card-body">
+          <div class="text-4xl">📐</div>
+          <h3 class="card-title">Matematika</h3>
+          <p>Maktab dasturi va abituriyentlar uchun tayyorgarlik.</p>
+          <span class="badge badge-outline">6 oy · haftada 3 dars</span>
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-delay="200" class="card bg-white shadow-sm">
+        <div class="card-body">
+          <div class="text-4xl">💻</div>
+          <h3 class="card-title">Dasturlash</h3>
+          <p>Python va veb-sayt yaratishni noldan o'rganing.</p>
+          <span class="badge badge-outline">5 oy · haftada 2 dars</span>
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-delay="300" class="card bg-white shadow-sm">
+        <div class="card-body">
+          <div class="text-4xl">🇷🇺</div>
+          <h3 class="card-title">Rus tili</h3>
+          <p>Kundalik muloqot va ish uchun rus tili.</p>
+          <span class="badge badge-outline">4 oy · haftada 3 dars</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="ustozlar" class="bg-white py-16 scroll-mt-16">
+    <div class="max-w-5xl mx-auto px-4">
+      <h2 data-aos="fade-up" class="text-3xl font-extrabold text-[#1e2a5a]">Ustozlar</h2>
+
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+
+        <div data-aos="fade-right" data-aos-delay="0" class="flex items-center gap-4 p-4 rounded-2xl bg-[#f6f7fb]">
+
+          <div class="avatar placeholder">
+            <div class="bg-[#1e2a5a] text-white rounded-full w-14"><span class="text-xl">N</span></div>
+          </div>
+          <div>
+            <p class="font-bold">Nilufar Karimova</p>
+            <p class="text-sm text-gray-600">Ingliz tili, IELTS 8.0</p>
+          </div>
+        </div>
+
+        <div data-aos="fade-right" data-aos-delay="150" class="flex items-center gap-4 p-4 rounded-2xl bg-[#f6f7fb]">
+          <div class="avatar placeholder">
+            <div class="bg-[#ff7a1a] text-white rounded-full w-14"><span class="text-xl">A</span></div>
+          </div>
+          <div>
+            <p class="font-bold">Akmal Tursunov</p>
+            <p class="text-sm text-gray-600">Matematika, 12 yillik tajriba</p>
+          </div>
+        </div>
+
+        <div data-aos="fade-right" data-aos-delay="300" class="flex items-center gap-4 p-4 rounded-2xl bg-[#f6f7fb]">
+          <div class="avatar placeholder">
+            <div class="bg-[#1e2a5a] text-white rounded-full w-14"><span class="text-xl">S</span></div>
+          </div>
+          <div>
+            <p class="font-bold">Sardor Rahimov</p>
+            <p class="text-sm text-gray-600">Dasturlash, backend dasturchi</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="narx" class="max-w-5xl mx-auto px-4 py-16 scroll-mt-16">
+    <h2 data-aos="fade-up" class="text-3xl font-extrabold text-[#1e2a5a]">Narxlar</h2>
+
+    <div data-aos="fade-up" class="overflow-x-auto mt-6 bg-white rounded-2xl shadow-sm">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Kurs</th>
+            <th>Davomiyligi</th>
+            <th>Oyiga</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Ingliz tili</td><td>3 oy</td><td class="font-bold">450 000 so'm</td></tr>
+          <tr><td>Matematika</td><td>6 oy</td><td class="font-bold">350 000 so'm</td></tr>
+          <tr><td>Dasturlash</td><td>5 oy</td><td class="font-bold">600 000 so'm</td></tr>
+          <tr><td>Rus tili</td><td>4 oy</td><td class="font-bold">400 000 so'm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-3 text-sm text-gray-600">Birinchi sinov darsi bepul.</p>
+  </section>
+
+  <section id="yozilish" class="bg-[#1e2a5a] scroll-mt-16">
+    <div class="max-w-md mx-auto px-4 py-16">
+      <h2 class="text-3xl font-extrabold text-white text-center">Kursga yoziling</h2>
+
+      <div data-aos="zoom-in" class="card bg-white mt-6">
+        <form action="https://formspree.io/f/SIZNING_ID" method="POST" class="card-body">
+          <input name="ism" type="text" placeholder="Ismingiz" required class="input input-bordered w-full">
+          <input name="telefon" type="tel" placeholder="Telefon raqamingiz" required minlength="9" class="input input-bordered w-full">
+          <select name="kurs" class="select select-bordered w-full">
+            <option>Ingliz tili</option>
+            <option>Matematika</option>
+            <option>Dasturlash</option>
+            <option>Rus tili</option>
+          </select>
+          <button type="submit" class="btn bg-[#ff7a1a] hover:bg-[#ff7a1a]/90 border-0 text-white">Yozilish</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer footer-center p-6 bg-white text-gray-600">
+    <div>
+      <p>📍 Toshkent, Yunusobod tumani · 📞 +998 90 123 45 67</p>
+      <p>© 2026 Bilim Maskani</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+  </script>
+</body>
+</html>
